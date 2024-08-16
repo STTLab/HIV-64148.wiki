@@ -36,6 +36,9 @@ docker run \
         -a strainline -ag="--minTrimmedLen 500 --minOvlpLen 1000 -t 1"
 ```
 
+> [!NOTE]
+> In this version, additional parameters only supported for Strainline. This is a known issue and it is under development for other assemblers.
+
 ### Switching between assemblers
 To swith between differnet assemblers, user have to specify an `-a` or `--assember` argument with the desired assembler of choice `{canu,strainline,goldrush,metaflye,rvhaplo,haplodmf,igda} [default: strainline]`.
 
